@@ -1,0 +1,71 @@
+.tier-box {
+display: grid;
+grid-template-columns: 90px 1fr  ;
+grid-template-rows: repeat(5, 60px);
+gap: 2px
+;
+}
+
+.box {
+    height: 60px;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+}
+
+.letter-box {
+    height: 60px;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+}
+
+#S {
+   background-color: rgb(194, 50, 50); 
+}
+
+#A {
+   background-color: rgb(216, 140, 70); 
+}
+
+#B {
+   background-color: rgb(255, 211, 91); 
+}
+
+#C {
+   background-color: rgb(251, 255, 32); 
+}
+
+#D {
+   background-color: rgb(251, 255, 32); 
+}
+
+#E {
+   background-color: rgb(251, 255, 32); 
+}
+
+.item-bank {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.item {
+  height: 50px;
+  padding: 6px 10px;
+  background-color: #d5e5ff;
+  color: #000000;
+  
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: grab;
+  flex-shrink: 0;
+}
+
+.item img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
