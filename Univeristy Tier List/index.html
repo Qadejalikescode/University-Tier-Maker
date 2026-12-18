@@ -1,41 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Univeristy Tier Ranker</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>University Tier Ranker</title>
 </head>
 <body>
-    <div class="tier-box">
-          <div class="letter-box" id="S"> 
-            <p>S</p>
-          </div>
-          <div class="box"></div>
-          <div class="letter-box" id="A">
-             <p>A</p>
-          </div>
-          <div class="box"></div>
-          <div class="letter-box" id="B">
-             <p>B</p>
-          </div>
-          <div class="box"></div>
-          <div class="letter-box" id="C">
-             <p>C</p>
-          </div>
-          <div class="box"></div>
-          <div class="letter-box" id="D">
-             <p>D</p>
-          </div>
-          <div class="box"></div>
-          <div class="letter-box" id="E">
-             <p>E</p>
-          </div>
-          <div class="box"></div>
-    </div>
+  <div class="page-wrapper">
+    <header class="site-header">
+      <div>
+        <h1>University Tier Ranker</h1>
+        <p>Drag and drop universities into tiers to compare your top choices. Your progress will be saved</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn btn-secondary" id="load-all-btn">Load All Database</button>
+        <button type="button" class="btn btn-danger" id="reset-btn">Reset Board</button>
+      </div>
+    </header>
 
-    <div class="item-bank" id="bank"></div>
-   
-    <script src="script.js"></script> 
+    <section class="controls-bar">
+      <form id="add-uni-form" class="add-form">
+        <input type="text" id="uni-name" placeholder="University name (e.g. HELP University)" required />
+        <input type="text" id="uni-domain" placeholder="Website domain for logo (e.g. help.edu.my)" />
+        <button type="submit" class="btn btn-primary">+ Add University</button>
+      </form>
+    </section>
+
+    <main class="tier-box" id="tier-board">
+      <div class="letter-box" id="S"><p>S</p></div>
+      <div class="box" data-tier="S"></div>
+
+      <div class="letter-box" id="A"><p>A</p></div>
+      <div class="box" data-tier="A"></div>
+
+      <div class="letter-box" id="B"><p>B</p></div>
+      <div class="box" data-tier="B"></div>
+
+      <div class="letter-box" id="C"><p>C</p></div>
+      <div class="box" data-tier="C"></div>
+
+      <div class="letter-box" id="D"><p>D</p></div>
+      <div class="box" data-tier="D"></div>
+
+      <div class="letter-box" id="E"><p>E</p></div>
+      <div class="box" data-tier="E"></div>
+    </main>
+
+    <section class="bank-section">
+      <div class="bank-header">
+        <h2>Unranked Universities (<span id="bank-count">0</span>)</h2>
+        <input type="search" id="search-bank" placeholder="Filter unranked universities..." />
+      </div>
+      <div class="item-bank box" id="bank" data-tier="bank"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
